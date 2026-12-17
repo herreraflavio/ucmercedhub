@@ -2146,6 +2146,22 @@
           box-shadow: none;
         }
 
+        /* Keep the full Pixel Loss wordmark visible in the stacked card. */
+        .pixel-loss .app-promo-media {
+          height: clamp(12.5rem, 43cqw, 300px);
+          background: #f7f8f8;
+        }
+
+        .pixel-loss .app-promo-art {
+          padding-bottom: 1.25rem;
+          object-fit: contain;
+          object-position: center;
+        }
+
+        .pixel-loss .promo-fullscreen-button {
+          bottom: 1.5rem;
+        }
+
         .app-promo-copy {
           position: relative;
           z-index: 3;
@@ -3080,6 +3096,11 @@
             gap: 1.5rem;
           }
 
+          /* The landscape artwork needs more width than the phone mockups. */
+          .app-promo-slide-inner.pixel-loss {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+
           /* Slightly tighter type and rhythm so the densest slide (event copy,
              caption, date card and highlights) fits the shorter banner. */
           .app-promo-copy > .promo-eyebrow {
@@ -3344,65 +3365,58 @@
         <div class="app-promo-frame js-slider" data-interval="7000">
           <div class="carousel-inner">
             <ul class="slides">
-              <!-- Promotion 1: NASA Space Apps Challenge — November 14–15, 2026 -->
+              <!-- Promotion 1: Pixel Loss — December 14–22, 2026 -->
               <li class="slide" data-active="true">
-                <div class="app-promo-slide-inner">
+                <div class="app-promo-slide-inner pixel-loss">
                   <div class="app-promo-copy">
-                    <span class="promo-eyebrow">Free Campus Hackathon</span>
+                    <span class="promo-eyebrow">Multiplayer Art Game</span>
                     <h3 class="promo-title app-promo-title">
-                      <span class="promo-title-text"
-                        >NASA Space Apps Challenge at UC Merced</span
-                      >
+                      <span class="promo-title-text">Pixel Loss at UC Merced</span>
                     </h3>
                     <p class="app-promo-text">
-                      Use NASA’s open data to build software, hardware, or data
-                      projects addressing real-world challenges. Join students
-                      across majors for a weekend of collaboration at UC Merced.
-                    </p>
-
-                    <p class="app-promo-caption">
-                      Submit the UC Merced headcount first, then complete NASA
-                      registration before November 14.
+                      Pick a rooftop on the campus map and start drawing, one
+                      pixel at a time. Other players can add to your design or
+                      paint over it.
                     </p>
 
                     <p class="app-promo-date">
                       <span class="app-promo-date-value"
-                        >November 14–15, 2026 · Starts Saturday at 9 AM</span
+                        >December 14–22, 2026 · Ends at noon PT</span
                       >
                       <span class="app-promo-date-location"
-                        >UC Merced Conference Center</span
+                        >Online · UC Merced campus map</span
                       >
                     </p>
 
                     <ul
                       class="app-promo-highlights"
-                      aria-label="NASA Space Apps Challenge highlights"
+                      aria-label="Pixel Loss game highlights"
                     >
-                      <li>Free to participate</li>
-                      <li>All majors welcome</li>
-                      <li>Teams of 1–6 participants</li>
+                      <li>Play as a guest or sign in</li>
+                      <li>New rooftops open at 8 PM PT through December 19</li>
+                      <li>Only white paint is available for the final 24 hours</li>
                     </ul>
 
                     <div class="promo-actions">
                       <a
-                        class="btn alt plausible-event-name=uc+merced+rsvp"
-                        href="https://docs.google.com/forms/d/e/1FAIpQLSe-EidK-Ysyw7scM1CV7j-wHBn8AMh9jzO06Uu1fCjFH8UdHA/viewform"
+                        class="btn alt plausible-event-name=play+pixel+loss"
+                        href="https://pixelloss.ucmercedhub.com/"
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        1. UC Merced RSVP
+                        Play Pixel Loss
                         <span
                           class="ui-icon ui-icon-external"
                           aria-hidden="true"
                         ></span>
                       </a>
                       <a
-                        class="btn ghost plausible-event-name=nasa+registration"
-                        href="https://www.spaceappschallenge.org/"
+                        class="btn ghost plausible-event-name=pixel+loss+how+to+play"
+                        href="https://pixelloss.ucmercedhub.com/#how-to-play"
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        2. NASA Registration
+                        How to Play
                         <span
                           class="ui-icon ui-icon-external"
                           aria-hidden="true"
@@ -3423,22 +3437,22 @@
                     <button
                       class="promo-image-trigger"
                       type="button"
-                      aria-label="Expand NASA Space Apps Merced poster"
+                      aria-label="Expand Pixel Loss artwork"
                       aria-controls="promo-image-viewer"
                     >
                       <img
                         class="app-promo-art"
-                        src="/img/promotional_banner/nasa_space_app_challenge/nasa_space_app_challenge_poster.jpeg"
-                        alt="Space Apps Merced registration poster for November 14–15, 2026, with QR codes for the UC Merced headcount and NASA registration."
+                        src="/img/promotional_banner/pixel_loss/pixel-loss-preview.png"
+                        alt="A pixel-art snowman and snow-covered pines above the Pixel Loss logo."
                         loading="lazy"
-                        width="1080"
-                        height="1350"
+                        width="1200"
+                        height="630"
                       />
                     </button>
                     <button
                       class="promo-fullscreen-button"
                       type="button"
-                      aria-label="Expand NASA Space Apps Merced poster"
+                      aria-label="Expand Pixel Loss artwork"
                       aria-controls="promo-image-viewer"
                     >
                       <img src="/assets/full_screen.png" alt="" />
